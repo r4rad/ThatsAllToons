@@ -1,0 +1,22 @@
+{
+    "name": "thats-all-toons-sdk",
+    "version": "1.0.0",
+    "description": "Node.js SDK for ThatsAllToons (Native C# Bridge)",
+    "main": "index.js",
+    "scripts": {
+        "test": "node test.js",
+        "build": "dotnet build adapter/ThatsAllToons.NodeAdapter.csproj -c Release"
+    },
+    "keywords": [
+        "toon",
+        "sdk",
+        "converter",
+        "csharp",
+        "interop"
+    ],
+    "author": "Technobranch Team",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "node-api-dotnet": "^0.9.0"
+    }
+}
